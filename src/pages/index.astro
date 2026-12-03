@@ -59,8 +59,8 @@ const activeSeries = seriesDefinitions.filter(series => getSeriesPosts(series.id
         <h1 id="posts-heading">Latest posts</h1>
         {markets.length > 0 && (
           <div class="fh-filters" role="group" aria-label="依市場篩選" hidden>
-            <button type="button" data-market="all" aria-pressed="true">全部</button>
-            {markets.map(market => <button type="button" data-market={market} aria-pressed="false">{regions[market]}日報</button>)}
+            <button class="mc-button" type="button" data-market="all" aria-pressed="true">全部</button>
+            {markets.map(market => <button class="mc-button" type="button" data-market={market} aria-pressed="false">{regions[market]}日報</button>)}
           </div>
         )}
       </div>
@@ -87,7 +87,7 @@ const activeSeries = seriesDefinitions.filter(series => getSeriesPosts(series.id
       </div>
       <div class="fh-foot">
         <span data-feed-count aria-live="polite">顯示 {Math.min(pageSize, posts.length)} 篇</span>
-        <button type="button" data-feed-more hidden>顯示更多</button>
+        <button class="mc-button" type="button" data-feed-more hidden>顯示更多</button>
         <a href={`${base}archive/`}>瀏覽 Archive <span aria-hidden="true">→</span></a>
       </div>
     </section>
