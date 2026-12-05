@@ -1,0 +1,15 @@
+{
+  "publishWorkflow": true,
+  "annotations": [
+    {
+      "from": "src",
+      "to": "src/config",
+      "kind": "validate",
+      "label": "文章進入 collection 時核對財經站分類",
+      "evidence": {
+        "path": "src/content.config.ts",
+        "fragment": "category: z.string().trim().min(1).refine(isCategory, 'Unknown category')"
+      }
+    }
+  ]
+}
