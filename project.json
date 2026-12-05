@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "kind": "content-site",
+  "entrypoints": [
+    {
+      "path": "src/content.config.ts",
+      "purpose": "檢查文章 frontmatter、系列與分類"
+    },
+    {
+      "path": "src/pages/index.astro",
+      "purpose": "依日期與台灣／國際市場組合首頁清單"
+    },
+    {
+      "path": "src/pages/posts/[id].astro",
+      "purpose": "渲染文章與 giscus 留言區"
+    },
+    {
+      "path": "src/config/comments.ts",
+      "purpose": "定位既有公開討論區"
+    },
+    {
+      "path": "agents/architecture/README.md",
+      "purpose": "專案架構、主要流程與修改入口"
+    }
+  ],
+  "commands": {
+    "taxonomy": "npm run check:taxonomy",
+    "build": "npm run build",
+    "seo": "npm run check:seo"
+  }
+}

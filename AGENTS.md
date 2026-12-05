@@ -35,3 +35,7 @@
 - Check colour-only CSS parity against mr-blog and inspect desktop/mobile when possible.
 - Stage the destination first, verify it is publicly available, then replace the two original article routes with canonical redirects. Do not remove unrelated posts.
 - Public giscus comments share mr-blog's existing public Discussions backend, keeping migrated post IDs stable. Never point the widget to the private source repository.
+
+## 架構與交接
+
+先讀[專案架構](agents/architecture/README.md)找出要改的資料流。看板從 [project.json](project.json) 讀取入口與驗證指令。程式流程變更後，以已啟用 RepoTrail 的 CodeGraph 執行 `codegraph sync`，核對 `.repotrail/workflow.json` 再一併提交。

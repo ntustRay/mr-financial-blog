@@ -1,0 +1,244 @@
+{
+  "schema": "repotrail/workflow-v1",
+  "snapshotId": "c9dc64073d1ca2b85df37565a977e8372ea82a53f497d6d57f14f9157b3e6b1a",
+  "partial": false,
+  "totals": {
+    "modules": 9,
+    "connections": 18,
+    "annotations": 1
+  },
+  "modules": [
+    {
+      "id": ".",
+      "label": "根目錄"
+    },
+    {
+      "id": ".github",
+      "label": ".github"
+    },
+    {
+      "id": "scripts",
+      "label": "scripts"
+    },
+    {
+      "id": "src",
+      "label": "src"
+    },
+    {
+      "id": "src/components",
+      "label": "src/components"
+    },
+    {
+      "id": "src/config",
+      "label": "src/config"
+    },
+    {
+      "id": "src/layouts",
+      "label": "src/layouts"
+    },
+    {
+      "id": "src/pages",
+      "label": "src/pages"
+    },
+    {
+      "id": "src/utils",
+      "label": "src/utils"
+    }
+  ],
+  "connections": [
+    {
+      "from": "src/pages",
+      "to": "src/components",
+      "kind": "imports",
+      "count": 42,
+      "evidence": {
+        "path": "src/pages/categories/[category].astro",
+        "line": 3
+      }
+    },
+    {
+      "from": "src/pages",
+      "to": "src/utils",
+      "kind": "imports",
+      "count": 40,
+      "evidence": {
+        "path": "src/pages/archive/index.astro",
+        "line": 4
+      }
+    },
+    {
+      "from": "src/pages",
+      "to": "src/layouts",
+      "kind": "imports",
+      "count": 26,
+      "evidence": {
+        "path": "src/pages/about.astro",
+        "line": 3
+      }
+    },
+    {
+      "from": "src/pages",
+      "to": "src/utils",
+      "kind": "calls",
+      "count": 23,
+      "evidence": {
+        "path": "src/pages/archive/index.astro",
+        "line": 38
+      }
+    },
+    {
+      "from": "src/pages",
+      "to": "src/config",
+      "kind": "imports",
+      "count": 22,
+      "evidence": {
+        "path": "src/pages/about.astro",
+        "line": 2
+      }
+    },
+    {
+      "from": "src/components",
+      "to": "src/utils",
+      "kind": "imports",
+      "count": 10,
+      "evidence": {
+        "path": "src/components/CategoryLink.astro",
+        "line": 2
+      }
+    },
+    {
+      "from": "src/components",
+      "to": "src/config",
+      "kind": "imports",
+      "count": 6,
+      "evidence": {
+        "path": "src/components/ArticleComments.astro",
+        "line": 2
+      }
+    },
+    {
+      "from": "src/components",
+      "to": "src/utils",
+      "kind": "calls",
+      "count": 6,
+      "evidence": {
+        "path": "src/components/CategoryLink.astro",
+        "line": 14
+      }
+    },
+    {
+      "from": "src/layouts",
+      "to": "src/components",
+      "kind": "imports",
+      "count": 6,
+      "evidence": {
+        "path": "src/layouts/BaseLayout.astro",
+        "line": 5
+      }
+    },
+    {
+      "from": "src/pages",
+      "to": "src/config",
+      "kind": "calls",
+      "count": 6,
+      "evidence": {
+        "path": "src/pages/categories/[category].astro",
+        "line": 19
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/config",
+      "kind": "imports",
+      "count": 4,
+      "evidence": {
+        "path": "src/content.config.ts",
+        "line": 4
+      }
+    },
+    {
+      "from": "src/layouts",
+      "to": "src/config",
+      "kind": "imports",
+      "count": 4,
+      "evidence": {
+        "path": "src/layouts/BaseLayout.astro",
+        "line": 4
+      }
+    },
+    {
+      "from": "src/utils",
+      "to": "src/config",
+      "kind": "imports",
+      "count": 4,
+      "evidence": {
+        "path": "src/utils/og.ts",
+        "line": 2
+      }
+    },
+    {
+      "from": "scripts",
+      "to": "src/utils",
+      "kind": "imports",
+      "count": 3,
+      "evidence": {
+        "path": "scripts/sync-ga4-views.mjs",
+        "line": 3
+      }
+    },
+    {
+      "from": "scripts",
+      "to": "src/utils",
+      "kind": "calls",
+      "count": 2,
+      "evidence": {
+        "path": "scripts/sync-ga4-views.mjs",
+        "line": 8
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/utils",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "src/content.config.ts",
+        "line": 6
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/config",
+      "kind": "calls",
+      "count": 1,
+      "evidence": {
+        "path": "src/content.config.ts",
+        "line": 21
+      }
+    },
+    {
+      "from": "src/utils",
+      "to": "src/config",
+      "kind": "calls",
+      "count": 1,
+      "evidence": {
+        "path": "src/utils/series.ts",
+        "line": 18
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "from": "src",
+      "to": "src/config",
+      "label": "文章進入 collection 時核對財經站分類",
+      "kind": "validate",
+      "state": "current",
+      "reason": "verified",
+      "evidence": {
+        "path": "src/content.config.ts",
+        "line": 20
+      }
+    }
+  ]
+}
