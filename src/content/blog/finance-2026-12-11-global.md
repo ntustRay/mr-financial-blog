@@ -23,7 +23,7 @@ references:
     url: "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
   - title: "Reuters｜2026-12-10，Nscale 暫停施工與公司回應"
     url: "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
-  - title: "中央社｜2026-12-11，Nscale 西維吉尼亞資料中心報導"
+  - title: "中央社｜2026-12-11 15:10 發布、15:30 更新，Nscale 西維吉尼亞資料中心"
     url: "https://www.cna.com.tw/news/aopl/202612110148.aspx"
   - title: "中央社｜2026-12-11 15:17，日本及南韓收盤"
     url: "https://www.cna.com.tw/news/afe/202612110152.aspx"
