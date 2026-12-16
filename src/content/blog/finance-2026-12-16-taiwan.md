@@ -27,6 +27,10 @@ references:
     url: "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124874"
   - title: "證交所｜2026-12-16 加權指數、個股收盤與本益比"
     url: "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261216&response=html&type=ALLBUT0999"
+  - title: "經濟日報｜2026-12-16 17:14，電價決議及平均費率"
+    url: "https://money.udn.com/money/story/7307/9944188"
+  - title: "證交所｜2026-12-16 三大法人買賣金額統計"
+    url: "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json"
   - title: "中央社｜2026-12-16 13:54，台股收盤"
     url: "https://www.cna.com.tw/news/afe/202612160151.aspx"
   - title: "鉅亨｜2026-12-16 14:47，台股盤後"
@@ -50,7 +54,7 @@ references:
   - title: "台積電 IR｜2027-01-08 公布 12 月營收"
     url: "https://investor.tsmc.com/english/financial-calendar"
   - title: "鴻海 IR｜2026-11-12 第三季實績與第四季展望"
-    url: "https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2154"
+    url: "https://ningxia.foxconn.com/zh-tw/press-center/press-releases/latest-news/2153"
   - title: "EIA｜2026-12-08 能源展望與下次發布日期"
     url: "https://www.eia.gov/outlooks/steo/outlook.php"
 ---
@@ -61,7 +65,7 @@ references:
 
 - **台積電在美國德州選定第二個生產基地。** 德州州長公布布拉佐斯郡園區規劃投資 **226 億美元**。台積電董事長發聲明確認擴張方向，施工與量產時程仍待正式披露。 [德州州長辦公室，12 月 15 日當地](https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county) · [中央社，12 月 16 日](https://www.cna.com.tw/news/afe/202612160031.aspx) · [Reuters，12 月 16 日](https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/)
 - **經濟部決議 2026 年下半年電價維持現行費率。** 工業用電平均每度新台幣 4.27 元（含稅），工業用戶可沿用現行費率估算月底用電成本。 [經濟部，12 月 16 日 16:47](https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124874)
-- **加權指數從 34,847.88 點低位回升，收 36,866.52 點（+2.12%）。** 三大法人合計買超約新台幣 43.55 億元，自營商淨買超占大半。明天先看到期後的現貨買盤和央行決議。 [證交所，12 月 16 日](https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261216&response=html&type=ALLBUT0999) · [鉅亨，15:02](https://news.cnyes.com/news/id/6695068)
+- **加權指數從 34,847.88 點低位回升，收 36,866.52 點（+2.12%）。** 三大法人合計買超約新台幣 43.55 億元，其中自營商約占八成。12 月 17 日先看到期後的現貨買盤和央行決議。 [證交所，12 月 16 日](https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261216&response=html&type=ALLBUT0999) · [鉅亨，15:02](https://news.cnyes.com/news/id/6695068)
 
 ## 1. 德州園區落點確認，現金流先看各期投資
 
@@ -71,7 +75,7 @@ references:
 
 ## 2. 下半年電價維持，補貼改善台電財務
 
-經濟部公告平均電價維持每度新台幣 **3.7823 元（未稅）**，工業及住宅用電平均分別為每度 **4.27、2.89 元（含稅）**。審議會把立法院通過追加預算撥補台電 **711 億元**納入決策。這些為各類平均，個別公司的帳單仍受用量、契約容量與尖離峰用電影響。對晶圓製造等高用電產線，現行費率讓同用量下的短期預算較易估算。2027 年電力成本仍要看台幣、進口燃料與後續正式費率。 [經濟部，12 月 16 日](https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124874) · [EIA，12 月 8 日](https://www.eia.gov/outlooks/steo/outlook.php)
+經濟部公告平均電價維持每度新台幣 **3.7823 元（未稅）**，工業及住宅用電平均分別為每度 **4.27、2.89 元（含稅）**。審議會把立法院通過追加預算撥補台電 **711 億元**納入決策。這些為各類平均，個別公司的帳單仍受用量、契約容量與尖離峰用電影響。對晶圓製造等高用電產線，現行費率讓同用量下的短期預算較易估算。2027 年電力成本仍要看台幣、進口燃料與後續正式費率。 [經濟部，12 月 16 日](https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124874) · [經濟日報，17:14](https://money.udn.com/money/story/7307/9944188) · [EIA，12 月 8 日](https://www.eia.gov/outlooks/steo/outlook.php)
 
 ## 3. 到期日反彈，外資現貨淨買超仍小
 
@@ -82,7 +86,7 @@ references:
 | 市場／公司／代號 | 12/16 收盤（TWD／股） | 影響、傳導與期間 | 來源與風險 |
 | --- | ---: | --- | --- |
 | TWSE 台積電（2330） | 2,020.00 | 直接。1–4 週看海外投資與費率消息如何影響估值。1–6 個月看分期資本支出與在台先進製程毛利，德州產出屬更長期 | 德州訂單、達產時程及單廠成本缺值。 [TWSE](https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261216&response=html&type=ALLBUT0999) · [中央社](https://www.cna.com.tw/news/afe/202612160031.aspx) · [經濟部](https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124874) |
-| TWSE 鴻海（2317） | 212.00 | 間接。1–4 週反映 AI 硬體股票的資金配置，1–6 個月觀察伺服器交付、零組件與系統組合如何影響獲利 | 公司已披露 AI 伺服器業務，德州晶圓廠採購與鴻海個別訂單的關係缺值。 [TWSE](https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261216&response=html&type=ALLBUT0999) · [鴻海 IR，11 月 12 日](https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2154) |
+| TWSE 鴻海（2317） | 212.00 | 間接。1–4 週反映 AI 硬體股票的資金配置，1–6 個月觀察伺服器交付、零組件與系統組合如何影響獲利 | 公司已披露 AI 伺服器業務，德州晶圓廠採購與鴻海個別訂單的關係缺值。 [TWSE](https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261216&response=html&type=ALLBUT0999) · [鴻海 IR，11 月 12 日](https://ningxia.foxconn.com/zh-tw/press-center/press-releases/latest-news/2153) |
 
 ## 潛力觀察標的
 
