@@ -1,4 +1,7 @@
 ---
+import Trending from '../components/Trending.astro';
+import Weekly from '../components/Weekly.astro';
+
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ViewCount from '../components/ViewCount.astro';
@@ -92,6 +95,8 @@ const activeSeries = seriesDefinitions.filter(series => getSeriesPosts(series.id
       </div>
     </section>
     <aside id="home-topics" class="fh-side" aria-label="瀏覽財金文章">
+      <Trending posts={posts} />
+      
       <section aria-labelledby="topics-heading">
         <div class="fh-heading"><h2 id="topics-heading">Topics</h2></div>
         <nav class="fh-topics" aria-label="文章分類">
@@ -122,6 +127,7 @@ const activeSeries = seriesDefinitions.filter(series => getSeriesPosts(series.id
       </section>}
     </aside>
   </div>
+  <Weekly />
 </BaseLayout>
 
 <script>
