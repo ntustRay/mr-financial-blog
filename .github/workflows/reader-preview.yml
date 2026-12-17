@@ -21,10 +21,15 @@ jobs:
       - run: npm run build > /tmp/build.log 2>&1 || (tail -80 /tmp/build.log; exit 1)
       - run: npm run check:seo
         continue-on-error: true
-      - run: |
-          sudo apt-get -o Acquire::Retries=1 -o Acquire::https::Timeout=10 -o Acquire::http::Timeout=10 install -y --no-install-recommends fonts-noto-cjk || (sudo apt-get update -qq && sudo apt-get install -y fonts-noto-cjk)
-          npm install --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.56.1
-          node qa-reader.mjs
+      - name: Install traditional Chinese font
+        run: |
+          mkdir -p "$HOME/.local/share/fonts"
+          curl --fail --location --max-time 30 --retry 1 -o "$HOME/.local/share/fonts/NotoSansCJKtc-Regular.otf" 'https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/TraditionalChinese/NotoSansCJKtc-Regular.otf'
+          fc-cache -f
+      - name: Prepare Chromium driver
+        run: npm install --prefix "$RUNNER_TEMP/driver" --ignore-scripts --no-audit --no-fund playwright-core@1.56.1 && ln -s "$RUNNER_TEMP/driver/node_modules/playwright-core" node_modules/playwright-core
+      - name: Capture
+        run: timeout 100 node qa-reader.mjs
       - uses: actions/upload-artifact@v7
         if: always()
         with:
