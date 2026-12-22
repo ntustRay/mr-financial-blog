@@ -14,7 +14,7 @@
     "check:taxonomy": "node scripts/check-taxonomy.mjs"
   },
   "dependencies": {
-    "micro-cues": "0.1.5",
+    "micro-cues": "0.1.6",
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.5",
     "astro": "^7.5.1"
